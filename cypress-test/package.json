@@ -2,5 +2,8 @@
   "name": "cypress-test",
   "devDependencies": {
     "cypress": "^16.7.0"
+  },
+  "allowScripts": {
+    "cypress@16.7.0": true
   }
 }
